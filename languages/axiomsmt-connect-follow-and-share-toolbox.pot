@@ -1,0 +1,2083 @@
+# Copyright (C) 2026 Joseph Mosley
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: AxiomSMT Connect, Follow, and Share Toolbox 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/axiomsmt-connect-follow-and-share-toolbox\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-23T21:29:21+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: axiomsmt-connect-follow-and-share-toolbox\n"
+
+#. Plugin Name of the plugin
+#: axiomsmt-connect-follow-and-share-toolbox.php
+#: includes/class-axcfs-admin.php:24
+#: includes/class-axcfs-admin.php:124
+msgid "AxiomSMT Connect, Follow, and Share Toolbox"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: axiomsmt-connect-follow-and-share-toolbox.php
+msgid "https://wordpress.org/plugins/axiomsmt-connect-follow-and-share-toolbox/"
+msgstr ""
+
+#. Description of the plugin
+#: axiomsmt-connect-follow-and-share-toolbox.php
+msgid "A slim social rail, inline and footer share buttons, and a share icon on every table and chart, with share links that get their own preview cards. Restyle it all on the AxioStyle Design page."
+msgstr ""
+
+#. Author of the plugin
+#: axiomsmt-connect-follow-and-share-toolbox.php
+msgid "AxioMetric"
+msgstr ""
+
+#. Author URI of the plugin
+#: axiomsmt-connect-follow-and-share-toolbox.php
+msgid "https://profiles.wordpress.org/josephmosley/"
+msgstr ""
+
+#: axiomsmt-connect-follow-and-share-toolbox.php:104
+#: includes/class-axcfs-admin.php:127
+#: assets/js/block.js:24
+msgid "Settings"
+msgstr ""
+
+#: axiomsmt-connect-follow-and-share-toolbox.php:104
+#: includes/class-axcfs-admin.php:141
+#: includes/class-axcfs-axiostyle.php:237
+msgid "Design"
+msgstr ""
+
+#: axiomsmt-connect-follow-and-share-toolbox.php:106
+#: includes/class-axcfs-admin.php:110
+msgid "Go Pro"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:25
+msgid "AxiomSMT Connect"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:53
+msgid "AxiomSMT Connect replaces Social Connection. Your settings were imported, and links shared earlier keep working. Please deactivate Social Connection so the two do not show twice."
+msgstr ""
+
+#: includes/class-axcfs-admin.php:103
+msgid "Profiles"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:104
+msgid "Placements"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:105
+msgid "Sharing"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:106
+msgid "SEO"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:127
+#: includes/class-axcfs-admin.php:142
+#: includes/class-axcfs-support.php:47
+msgid "Support"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:134
+msgid "Your Social Connection settings were imported. Inline buttons and the footer share row start off so your site looks the same; turn them on under Placements."
+msgstr ""
+
+#: includes/class-axcfs-admin.php:170
+msgid "Paste the link to each profile you want in the floating bar. Empty ones are hidden. Drag rows to change the order."
+msgstr ""
+
+#: includes/class-axcfs-admin.php:173
+msgid "Order"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:173
+msgid "Platform"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:173
+msgid "Profile link"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:173
+msgid "Label (optional)"
+msgstr ""
+
+#. translators: %s platform
+#: includes/class-axcfs-admin.php:186
+#, php-format
+msgid "%s label"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:191
+msgid "Discord: use an invite link set to never expire with no use limit, or it stops working after 7 days."
+msgstr ""
+
+#: includes/class-axcfs-admin.php:200
+#: includes/class-axcfs-axiostyle.php:439
+#: includes/class-axcfs-axiostyle.php:742
+#: includes/class-axcfs-axiostyle.php:936
+msgid "Floating bar"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:202
+#: includes/class-axcfs-admin.php:211
+msgid "Show"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:202
+msgid "Show the floating follow and share bar on every page"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:203
+msgid "Position and look"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:203
+msgid "Open Design"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:203
+msgid "Choose the screen edge, vertical or horizontal layout, alignment and colors on the Design page."
+msgstr ""
+
+#: includes/class-axcfs-admin.php:204
+msgid "Distance from top"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:205
+msgid "Full bar from"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:205
+msgid "Narrower screens get a slim edge tab with a slide-out drawer, so the bar never covers content."
+msgstr ""
+
+#: includes/class-axcfs-admin.php:206
+msgid "Hide on page IDs"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:209
+#: includes/class-axcfs-axiostyle.php:567
+#: includes/class-axcfs-axiostyle.php:1098
+msgid "Footer share row"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:211
+msgid "One slim row of share icons above the footer"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:212
+msgid "Placement"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:217
+msgid "Automatic"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:218
+msgid "I will place the [axcfs_share] shortcode or Share Buttons block myself"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:225
+msgid "Inline share buttons"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:227
+msgid "Position"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:232
+msgid "Off"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:233
+msgid "Above content"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:234
+msgid "Below content"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:235
+msgid "Both"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:240
+msgid "Label"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:240
+msgid "Shown before the buttons. Leave empty for none."
+msgstr ""
+
+#: includes/class-axcfs-admin.php:241
+#: includes/class-axcfs-admin.php:247
+msgid "Show on"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:244
+msgid "Tables and charts"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:246
+msgid "Share icon"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:246
+msgid "Add a small round share icon to the corner of every table"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:246
+msgid "The icon floats over the corner and takes no space, so tables keep their exact size."
+msgstr ""
+
+#: includes/class-axcfs-admin.php:248
+msgid "Chart CSS classes"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:248
+msgid "Tables are found automatically. List the outer CSS class of any chart or custom block that should get a share icon too. Elements with a data-axcfs-share attribute are included as well."
+msgstr ""
+
+#: includes/class-axcfs-admin.php:249
+msgid "Skip CSS classes"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:249
+msgid "WooCommerce tables, calendars, layout tables and anything with the axcfs-no-share class are always skipped."
+msgstr ""
+
+#: includes/class-axcfs-admin.php:259
+msgid "Share to"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:260
+msgid "These appear in the share menus, the inline buttons and the footer row."
+msgstr ""
+
+#: includes/class-axcfs-admin.php:270
+msgid "\"More options\" opens the device's own share menu (texts, Instagram, Discord and other apps) and only appears where the browser supports it."
+msgstr ""
+
+#: includes/class-axcfs-admin.php:272
+msgid "X handle for \"via\""
+msgstr ""
+
+#: includes/class-axcfs-admin.php:272
+msgid "Adds \"via @yourhandle\" to posts shared on X."
+msgstr ""
+
+#: includes/class-axcfs-admin.php:273
+msgid "Tracking"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:273
+msgid "Tag shared links so Google Analytics shows which platform brought each visitor"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:287
+msgid "An SEO plugin is active, so it keeps handling page titles, descriptions and preview images. This plugin only adds share cards for tables and table structured data."
+msgstr ""
+
+#: includes/class-axcfs-admin.php:288
+msgid "No SEO plugin found, so this plugin also adds basic preview card tags to your pages."
+msgstr ""
+
+#: includes/class-axcfs-admin.php:292
+msgid "Structured data"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:292
+msgid "Describe each table to search engines (titles and links only, never table data)"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:293
+msgid "Share link base"
+msgstr ""
+
+#. translators: %s example URL
+#: includes/class-axcfs-admin.php:293
+#, php-format
+msgid "Table share links look like %s"
+msgstr ""
+
+#: includes/class-axcfs-admin.php:295
+msgid "Using a page cache? Exclude URLs that start with your share link base from caching. Social sites and visitors get different responses from those links."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:32
+#: includes/class-axcfs-axiostyle.php:33
+#: includes/class-axcfs-axiostyle.php:228
+msgid "AxiomSMT Design"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:66
+msgid "Bar, buttons and icons on your site"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:165
+msgid "Copied"
+msgstr ""
+
+#. translators: %d: number of matching selectors
+#: includes/class-axcfs-axiostyle.php:167
+#, php-format
+msgid "%d found"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:191
+#: includes/class-axcfs-axiostyle.php:463
+#: includes/class-axcfs-axiostyle.php:478
+msgid "Top"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:192
+#: includes/class-axcfs-axiostyle.php:479
+msgid "Middle"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:193
+#: includes/class-axcfs-axiostyle.php:464
+#: includes/class-axcfs-axiostyle.php:480
+msgid "Bottom"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:194
+#: includes/class-axcfs-axiostyle.php:461
+#: includes/class-axcfs-axiostyle.php:478
+#: includes/class-axcfs-axiostyle.php:540
+#: includes/class-axcfs-axiostyle.php:575
+msgid "Left"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:195
+#: includes/class-axcfs-axiostyle.php:479
+#: includes/class-axcfs-axiostyle.php:541
+#: includes/class-axcfs-axiostyle.php:576
+msgid "Center"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:196
+#: includes/class-axcfs-axiostyle.php:462
+#: includes/class-axcfs-axiostyle.php:480
+#: includes/class-axcfs-axiostyle.php:542
+#: includes/class-axcfs-axiostyle.php:577
+msgid "Right"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:197
+msgid "Use a hex code like #03002e or RGB like 3, 0, 46"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:198
+msgid "You have changes that aren't saved yet."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:199
+msgid "Unsaved changes"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:211
+msgid "Style"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:211
+msgid "Colors and layout, with a live preview"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:212
+msgid "Fine-tune"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:212
+msgid "Exact padding, sizes and positions"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:213
+msgid "CSS"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:213
+msgid "Edit the styles block by block"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:214
+msgid "Selectors"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:214
+msgid "Every class name and what it styles"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:232
+msgid "AxioStyle Design"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:233
+msgid "Make the floating bar, follow logos and share buttons match your site. Pick colors, choose a layout and see it change in the preview before you save."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:235
+msgid "Connect settings"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:277
+msgid "Design saved."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:278
+msgid "Put back to the theme's look."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:320
+msgid "Open the color picker"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:324
+msgid "Hex code"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:324
+#: includes/class-axcfs-support.php:147
+msgid "Theme"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:325
+msgid "Red, green, blue (0 to 255 each)"
+msgstr ""
+
+#. translators: %s: field label
+#: includes/class-axcfs-axiostyle.php:325
+#, php-format
+msgid "%s as RGB"
+msgstr ""
+
+#. translators: %s: field label
+#: includes/class-axcfs-axiostyle.php:326
+msgid "Use theme"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:328
+msgid "None"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:388
+msgid "Empty colors follow the color theme. Type a hex code or RGB, or click the square to pick a color."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:390
+#: includes/class-axcfs-axiostyle.php:618
+msgid "Save design"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:397
+msgid "Color theme"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:397
+msgid "The starting point for every color below."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:416
+msgid "Main color"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:417
+msgid "Accent color"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:420
+msgid "\"Match my theme\" uses the main colors from your theme's style settings (block themes). Other themes fall back to Navy."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:422
+msgid "Button size"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:428
+msgid "Small"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:429
+msgid "Medium"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:430
+msgid "Large"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:439
+msgid "The bar that stays on screen with your follow logos and the share button."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:441
+#: includes/class-axcfs-axiostyle.php:520
+msgid "Layout"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:447
+#: includes/class-axcfs-axiostyle.php:527
+msgid "Vertical"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:448
+#: includes/class-axcfs-axiostyle.php:526
+msgid "Horizontal"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:455
+msgid "Screen edge"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:471
+msgid "Position along the edge"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:485
+msgid "\"Top\" uses the distance from the top on the Placements tab."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:489
+#: includes/class-axcfs-axiostyle.php:501
+#: includes/class-axcfs-axiostyle.php:513
+#: includes/class-axcfs-axiostyle.php:593
+msgid "Background"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:490
+#: includes/class-axcfs-axiostyle.php:503
+#: includes/class-axcfs-axiostyle.php:515
+#: includes/class-axcfs-axiostyle.php:595
+msgid "Border"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:491
+msgid "Highlight"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:491
+msgid "Share button, hover ring and Follow buttons."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:498
+msgid "Follow logos"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:498
+msgid "Your social profile logos in the floating bar and the phone menu."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:501
+msgid "The tile behind each logo."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:502
+#: includes/class-axcfs-axiostyle.php:514
+#: includes/class-axcfs-axiostyle.php:594
+msgid "Logo"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:510
+msgid "Share logos"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:510
+msgid "The share buttons above or below posts, from the shortcode and block, and in the footer row."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:516
+msgid "Mouse-over background"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:534
+#: includes/class-axcfs-axiostyle.php:569
+msgid "Alignment"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:549
+msgid "Label (\"Share this:\")"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:555
+msgid "Beside"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:556
+msgid "Above"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:557
+msgid "Hidden"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:567
+msgid "The slim row of share logos above your footer. It uses the share logo colors."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:584
+msgid "Row background"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:590
+msgid "Table and chart icon"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:590
+msgid "The small round share icon on the corner of each table and chart."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:595
+msgid "The thin ring around the icon. White by default."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:599
+msgid "Corner"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:605
+msgid "Top left"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:606
+msgid "Top right"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:619
+msgid "Put every style setting on this tab back to the theme's look? The color theme and button size stay as they are."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:619
+msgid "Reset everything on this tab"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:635
+msgid "Put this section back to the theme's look?"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:636
+msgid "Reset this section"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:660
+msgid "Live preview"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:660
+msgid "Hover the logos to try them."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:669
+msgid "@yourname"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:669
+#: includes/class-axcfs-platforms.php:51
+#: includes/class-axcfs-platforms.php:52
+#: includes/class-axcfs-platforms.php:53
+#: includes/class-axcfs-platforms.php:54
+#: includes/class-axcfs-platforms.php:55
+#: includes/class-axcfs-platforms.php:56
+#: includes/class-axcfs-platforms.php:58
+#: includes/class-axcfs-platforms.php:61
+#: includes/class-axcfs-platforms.php:62
+#: includes/class-axcfs-platforms.php:63
+#: includes/class-axcfs-platforms.php:64
+msgid "Follow"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:690
+#: includes/class-axcfs-settings.php:46
+msgid "Share this:"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:718
+msgid "Padding boxes (top, right, bottom, left) for the floating bar, share rows and footer row"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:719
+msgid "Exact position: distance from the screen edge and along it, in pixels"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:720
+msgid "Logo and button sizes, icon size, gaps between logos"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:721
+msgid "Corner roundness, border width and shadow strength"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:722
+msgid "Mouse-over colors, Follow chip colors and label text color and size"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:723
+msgid "Separate colors for inline buttons, the footer row and the phone share bar"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:724
+msgid "Button shapes, outline style, hover effects, names next to icons and dark mode"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:725
+msgid "Colors typed as hex or RGB, all shown in the same live preview"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:730
+msgid "Set every size and position to the pixel"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:731
+msgid "The Style tab covers colors and layout. Fine-tune, part of Pro, lets you type exact numbers:"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:738
+msgid "Get Fine-tune with Pro"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:741
+msgid "Example of the Fine-tune settings"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:742
+msgid "Example"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:744
+msgid "Padding"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:745
+msgid "From the edge"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:746
+msgid "Gap between logos"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:747
+msgid "Corners"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:748
+msgid "Mouse-over"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:764
+msgid "What is a selector?"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:765
+msgid "A selector is the name CSS uses to pick which part of the page a style applies to. Most here are class names that start with a dot, like .axcfs-rail, which is the floating bar."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:767
+msgid "Find the part you want to change in the list below. Type in the search box to narrow it down."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:768
+msgid "Click a selector to copy it, then use it in Appearance > Customize > Additional CSS (or the CSS tab with Pro)."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:769
+msgid "Not sure which part is which? Right-click it on your site, choose Inspect, and look for a class starting with \"axcfs-\". Then search for it here."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:773
+msgid "With Pro, the CSS tab shows the styles for each of these parts in its own small box, with tips, a Save button and a Reset button."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:774
+msgid "See how it works"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:780
+msgid "Search selectors"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:781
+msgid "Search: bar, share, chip, .axcfs-btn, color…"
+msgstr ""
+
+#. translators: %d: number of selectors
+#: includes/class-axcfs-axiostyle.php:785
+#, php-format
+msgid "%d selector"
+msgid_plural "%d selectors"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-axcfs-axiostyle.php:807
+msgid "Selector"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:808
+msgid "What it styles"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:822
+msgid "Nothing matches that search."
+msgstr ""
+
+#. translators: %s: what the item is
+#: includes/class-axcfs-axiostyle.php:836
+#, php-format
+msgid "Mouse-over or active look of: %s"
+msgstr ""
+
+#. translators: 1: what the item is, 2: a state such as "open" or "done"
+#: includes/class-axcfs-axiostyle.php:840
+#, php-format
+msgid "%1$s, when it is %2$s"
+msgstr ""
+
+#. translators: 1: an HTML tag or part such as "img", 2: what the parent is
+#: includes/class-axcfs-axiostyle.php:844
+#, php-format
+msgid "The %1$s inside: %2$s"
+msgstr ""
+
+#. translators: %s: name of the part of the page
+#: includes/class-axcfs-axiostyle.php:847
+#, php-format
+msgid "Part of: %s"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:866
+msgid "Edit the styles one small block at a time"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:867
+msgid "The AxioStyle CSS editor comes with Pro. Instead of one long stylesheet, you get the CSS for each part of the bar and buttons in its own labeled box:"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:869
+msgid "A plain-English name for every block, like \"Share buttons\""
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:870
+msgid "Tips under each box, like \"change border-radius to make the buttons square\""
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:871
+msgid "Type your changes right in the box"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:872
+msgid "Save one box, or Save all at the top or bottom of the page"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:873
+msgid "Reset any box back to the plugin's original CSS in one click"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:874
+msgid "Your changes survive plugin updates"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:877
+msgid "Get AxioStyle with Pro"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:879
+msgid "The Style and Selectors tabs are free."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:879
+msgid "Open Selectors"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:882
+msgid "Example block"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:899
+msgid "Theme colors and sizes"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:900
+msgid "Used by every part below"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:901
+msgid "Starting values for the color variables. The color theme you pick replaces them, so editing here only matters if something loads before the theme colors."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:903
+msgid "Change --axcfs-shadow to make every shadow softer or stronger, for example 0 4px 12px rgba(0, 0, 0, .12)."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:904
+msgid "To change colors, use the Style tab instead: it works with every theme."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:907
+msgid "The whole page: holds the --axcfs- color and size variables"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:911
+msgid "Theme resets"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:912
+msgid "Buttons, links and lists inside the bar and share rows"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:913
+msgid "Many themes style every button and list. These rules undo that inside the plugin's parts so they look the same on any theme, and add a keyboard focus ring."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:915
+msgid "Change outline on the :focus rules to restyle the ring keyboard users see."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:916
+msgid "Leave the rest alone unless your theme still leaks bullets or underlines into the bar."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:919
+msgid "Buttons in the floating bar"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:920
+msgid "Buttons in share rows"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:921
+msgid "Buttons in the share menu"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:922
+#: includes/class-axcfs-axiostyle.php:1121
+msgid "The table and chart share icon"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:923
+msgid "Links in the floating bar"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:924
+msgid "Links in share rows"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:925
+msgid "Links in the share menu"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:926
+msgid "Lists in the floating bar"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:927
+msgid "Lists in share rows"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:928
+msgid "List items in the floating bar"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:929
+msgid "List items in share rows"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:930
+#: includes/class-axcfs-axiostyle.php:931
+msgid "Bullets some themes add (removed)"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:932
+msgid "Every logo icon (SVG)"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:937
+msgid "Your site: the bar on the side of the screen"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:938
+msgid "The bar box itself: where it sits, its background, border, corners and shadow, and the list of logos inside it."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:940
+msgid "Raise the 14px in border-radius for rounder corners, or set it to 0 for a square bar."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:941
+msgid "Change gap on .axcfs-rail__list to put more space between the logos."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:942
+msgid "Raise z-index on .axcfs-rail if a sticky header covers the bar."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:945
+msgid "The floating bar box"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:946
+msgid "The bar when it is on the left edge"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:947
+msgid "The bar when it is on the right edge"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:948
+msgid "The list of logos inside the bar"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:949
+msgid "One spot in the bar (a logo with its Follow chip)"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:950
+msgid "The thin line between the follow logos and the share button"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:954
+msgid "Follow logos and share button in the bar"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:955
+msgid "Your site: each logo in the floating bar"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:956
+msgid "The tile behind each follow logo, its colors and mouse-over ring, the filled share button and the small hide arrow."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:958
+msgid "Change border-radius on .axcfs-rail__icon to 50% for round logo tiles."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:959
+msgid "Change the .45 in the .axcfs-rail .axcfs-ico size to make logos bigger or smaller inside their tiles."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:960
+msgid "Remove the box-shadow line in the :hover rule if you don't want the ring on mouse-over."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:963
+msgid "A follow logo tile in the bar"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:964
+msgid "The share button in the bar"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:965
+msgid "A logo while its Follow chip is open"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:966
+msgid "A logo while the mouse is over it"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:967
+#: includes/class-axcfs-axiostyle.php:1073
+msgid "Mouse-over look with the Brand colors theme"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:968
+msgid "Open look with the Brand colors theme"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:969
+msgid "The small arrow that hides the bar"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:970
+msgid "Logo size inside the bar"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:971
+msgid "Size of the hide arrow"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:975
+msgid "Floating bar layouts"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:976
+msgid "Your site: the bar in the middle or bottom of a side, or across the top or bottom"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:977
+msgid "Rules for the layout choices on the Style tab: middle or bottom of a side, horizontal along the top or bottom edge, and a bar that floats away from the edge."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:979
+msgid "Change the 24px on the halign rules to move a horizontal bar further from the corner."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:980
+msgid "Change the 32px in the admin-bar rule if your theme's top toolbar is a different height."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:983
+msgid "A side bar centered top to bottom"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:984
+msgid "The edge tab of a centered side bar"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:985
+msgid "A side bar near the bottom"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:986
+msgid "The edge tab of a side bar near the bottom"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:987
+msgid "A bar moved away from the edge (rounded on all corners)"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:988
+msgid "A horizontal bar along the bottom edge"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:989
+msgid "A horizontal bar along the top edge"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:990
+msgid "A top bar, moved below the WordPress toolbar when you are logged in"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:991
+msgid "A horizontal bar moved away from the edge"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:992
+msgid "A horizontal bar on the left"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:993
+msgid "A horizontal bar on the right"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:994
+msgid "The logos of a horizontal bar, side by side"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:995
+msgid "One spot in a horizontal bar"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:996
+msgid "The upright divider line in a horizontal bar"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:997
+msgid "The hide arrow in a horizontal bar"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1001
+msgid "Follow chip"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1002
+msgid "Your site: the bubble with your @name and a Follow button that slides out of a logo"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1003
+msgid "The pill that opens next to a logo on mouse-over, the Follow (or Join) button inside it, and where it opens for each bar layout."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1005
+msgid "Change border-radius on .axcfs-chip to 10px for a less rounded bubble."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1006
+msgid "Change font-size on .axcfs-chip to make the @name bigger or smaller."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1007
+msgid "Delete the animation line on .axcfs-chip to show it without the slide."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1010
+msgid "The Follow chip"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1011
+msgid "The chip when the bar is on the left"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1012
+msgid "The chip when the bar is on the right"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1013
+msgid "An invisible bridge so the chip stays open while the mouse moves onto it"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1014
+msgid "The chip of a horizontal bar (opens above)"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1015
+msgid "The chip of a top bar (opens below)"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1016
+msgid "The Follow button in the chip"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1017
+msgid "Follow buttons (chip and phone menu)"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1021
+msgid "Edge tab"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1022
+msgid "Your site: the small tab that brings the bar back, and the tab on phones"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1023
+msgid "After a visitor hides the bar, and on small screens, a slim tab sits on the edge. Tapping it opens the bar or the phone menu."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1025
+msgid "Change width and height on .axcfs-root .axcfs-tab to make the tab easier to tap."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1028
+msgid "The edge tab"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1029
+msgid "The tab on the left edge"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1030
+msgid "The tab on the right edge"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1031
+msgid "The tab of a horizontal bar"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1032
+msgid "The bar after a visitor hides it"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1033
+msgid "The tab after a visitor hides the bar"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1037
+msgid "Phone menu"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1038
+msgid "Your site on phones: the panel that opens from the edge tab"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1039
+msgid "A list of your profiles with Follow buttons and a big Share this page button, for screens too small for the bar."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1041
+msgid "Change width on .axcfs-drawer for a wider or narrower menu."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1042
+msgid "Change height on .axcfs-root .axcfs-drawer__row for taller rows."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1045
+msgid "The phone menu panel"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1046
+#: includes/class-axcfs-axiostyle.php:1149
+msgid "Its heading line"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1047
+msgid "The \"Follow us\" title"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1048
+#: includes/class-axcfs-axiostyle.php:1151
+msgid "The close button"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1049
+msgid "The list of profiles"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1050
+msgid "One profile row"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1051
+msgid "The logo and name in a row"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1052
+msgid "The logo tile in a row"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1053
+msgid "The Follow button in a row"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1054
+msgid "The Share this page button"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1055
+#: includes/class-axcfs-axiostyle.php:1148
+msgid "The menu while closed"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1059
+msgid "Share buttons"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1060
+msgid "Your site: share rows above or below posts, the shortcode and block, and the footer row"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1061
+msgid "The row of share logos, its \"Share this:\" label, each round button, and the mouse-over look."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1063
+msgid "Change border-radius on .axcfs-share .axcfs-btn to 8px for rounded squares."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1064
+msgid "Change gap on .axcfs-share__list to space the buttons further apart."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1065
+msgid "Delete the transform line in the :hover rule to stop the small lift on mouse-over."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1068
+msgid "A row of share buttons with its label"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1069
+msgid "The \"Share this:\" label"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1070
+msgid "The list of share buttons"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1071
+msgid "One share button"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1072
+msgid "The logo inside a share button"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1074
+msgid "Keyboard focus look with the Brand colors theme"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1075
+msgid "A button just after it was used (for example Copy link)"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1076
+msgid "Buttons kept hidden (the phone Share button on computers)"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1077
+msgid "The platform name next to a logo (shown with Pro's labels option)"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1081
+msgid "Share button layouts"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1082
+msgid "Your site: share rows set to vertical, centered or right, or with the label above or hidden"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1083
+msgid "Rules for the share layout choices on the Style tab."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1085
+msgid "Add gap: 12px to .axcfs-share--stack .axcfs-share__list for more room in a vertical list."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1088
+msgid "Share buttons in a vertical list"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1089
+msgid "A share row with the label above the buttons"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1090
+msgid "The label when it is hidden"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1091
+msgid "A centered share row"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1092
+msgid "The buttons of a centered row"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1093
+msgid "A right-aligned share row"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1094
+msgid "The buttons of a right-aligned row"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1099
+msgid "Your site: the slim row of share logos above the footer"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1100
+msgid "The strip that holds the footer share buttons: its padding, background, top line and button size."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1102
+msgid "Change padding on .axcfs-footer-row for a taller or slimmer strip."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1103
+msgid "Change the 36px on .axcfs-footer-row .axcfs-share for bigger footer buttons."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1106
+msgid "The footer share strip"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1107
+msgid "The buttons row inside it"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1108
+msgid "Footer buttons set to the left"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1109
+msgid "Footer buttons set to the right"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1113
+msgid "Table and chart share icon"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1114
+msgid "Your site: the round icon on the corner of each table and chart"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1115
+msgid "It floats over the corner, takes no space and never changes the table's size."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1117
+msgid "Change width and height (30px) for a bigger icon."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1118
+msgid "Change border-radius to 8px for a rounded square icon."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1122
+msgid "Its larger invisible touch area"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1123
+msgid "The share symbol inside it"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1127
+msgid "Shared table highlight"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1128
+msgid "Your site: when someone opens a link to one table, it gets a short outline"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1129
+msgid "The outline that shows which table a shared link pointed to, then fades away."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1131
+msgid "Change the 1.6s in transition to keep the outline longer before it fades."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1134
+msgid "The table a shared link points to"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1135
+msgid "The same table as the outline fades"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1139
+msgid "Share menu"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1140
+msgid "Your site: the small menu that opens from the bar's share button and the table icon"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1141
+msgid "A white card listing every share option. Its logo circles use the share logo colors from the Style tab."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1143
+msgid "Change width on .axcfs-menu for a wider menu."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1144
+msgid "Change background and color on .axcfs-menu for a dark menu (also change the item colors)."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1147
+msgid "The share menu card"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1150
+msgid "The \"Share this page\" title"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1152
+msgid "One share option"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1153
+msgid "Share options that are buttons (Copy link)"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1154
+msgid "The logo circle of an option"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1158
+msgid "Reduced motion and printing"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1159
+msgid "Visitors who turn off animations, and printed pages"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1160
+msgid "Turns off the slide and fade animations for visitors who ask for less motion, and hides the bar and buttons when a page is printed."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1162
+msgid "Remove .axcfs-share from the print rule if you want share rows on printed pages."
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1165
+msgid "The Follow chip (no animation)"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1166
+msgid "The phone menu (no animation)"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1167
+msgid "The share menu (no animation)"
+msgstr ""
+
+#: includes/class-axcfs-axiostyle.php:1168
+msgid "The floating bar (hidden when printing)"
+msgstr ""
+
+#: includes/class-axcfs-frontend.php:106
+msgid "Link copied!"
+msgstr ""
+
+#: includes/class-axcfs-frontend.php:107
+msgid "Copy link to this table"
+msgstr ""
+
+#: includes/class-axcfs-frontend.php:108
+#: includes/class-axcfs-frontend.php:138
+#: includes/class-axcfs-frontend.php:300
+#: includes/class-axcfs-frontend.php:337
+msgid "Share this page"
+msgstr ""
+
+#: includes/class-axcfs-frontend.php:109
+msgid "Share this table"
+msgstr ""
+
+#: includes/class-axcfs-frontend.php:110
+msgid "Share this chart"
+msgstr ""
+
+#: includes/class-axcfs-frontend.php:111
+#: includes/class-axcfs-frontend.php:321
+msgid "Close"
+msgstr ""
+
+#. translators: %s: site name
+#: includes/class-axcfs-frontend.php:274
+#, php-format
+msgid "%s on social media"
+msgstr ""
+
+#. translators: 1: Follow/Join, 2: site name, 3: platform
+#: includes/class-axcfs-frontend.php:284
+#, php-format
+msgid "%1$s %2$s on %3$s"
+msgstr ""
+
+#: includes/class-axcfs-frontend.php:306
+msgid "Hide social bar"
+msgstr ""
+
+#: includes/class-axcfs-frontend.php:313
+msgid "Show social links"
+msgstr ""
+
+#: includes/class-axcfs-frontend.php:320
+msgid "Follow us"
+msgstr ""
+
+#: includes/class-axcfs-go-pro.php:45
+msgid "AxioStyle Fine-tune"
+msgstr ""
+
+#: includes/class-axcfs-go-pro.php:45
+msgid "Exact padding, positions, sizes, gaps and corners in pixels, plus button shapes, hover effects and dark mode."
+msgstr ""
+
+#: includes/class-axcfs-go-pro.php:46
+msgid "AxioStyle CSS editor"
+msgstr ""
+
+#: includes/class-axcfs-go-pro.php:46
+msgid "The plugin's CSS in small labeled blocks with tips, Save and Reset for each."
+msgstr ""
+
+#: includes/class-axcfs-go-pro.php:47
+msgid "Phone share bar"
+msgstr ""
+
+#: includes/class-axcfs-go-pro.php:47
+msgid "A floating share bar at the bottom of phone screens, where thumbs can reach it."
+msgstr ""
+
+#: includes/class-axcfs-go-pro.php:48
+msgid "Click-to-share quotes"
+msgstr ""
+
+#: includes/class-axcfs-go-pro.php:48
+msgid "A quote block visitors can share with one click."
+msgstr ""
+
+#: includes/class-axcfs-go-pro.php:49
+msgid "Share icon on images"
+msgstr ""
+
+#: includes/class-axcfs-go-pro.php:49
+msgid "A share button on your post images and charts."
+msgstr ""
+
+#: includes/class-axcfs-go-pro.php:50
+msgid "Share counts and analytics"
+msgstr ""
+
+#: includes/class-axcfs-go-pro.php:50
+msgid "Share counts kept on your own site, plus a dashboard of shares per day and top platforms."
+msgstr ""
+
+#: includes/class-axcfs-go-pro.php:51
+msgid "Branded share images"
+msgstr ""
+
+#: includes/class-axcfs-go-pro.php:51
+msgid "Share images made with your logo and colors."
+msgstr ""
+
+#: includes/class-axcfs-go-pro.php:52
+msgid "Per-post share text"
+msgstr ""
+
+#: includes/class-axcfs-go-pro.php:52
+msgid "Your own share title, text and image for each post and table."
+msgstr ""
+
+#: includes/class-axcfs-go-pro.php:53
+msgid "Display rules"
+msgstr ""
+
+#: includes/class-axcfs-go-pro.php:53
+msgid "Choose where each placement shows: post types, categories, pages and devices."
+msgstr ""
+
+#: includes/class-axcfs-go-pro.php:54
+msgid "More platforms"
+msgstr ""
+
+#: includes/class-axcfs-go-pro.php:54
+msgid "More follow and share platforms, including YouTube and TikTok."
+msgstr ""
+
+#: includes/class-axcfs-go-pro.php:71
+msgid "More places to share, and proof that it works"
+msgstr ""
+
+#: includes/class-axcfs-go-pro.php:72
+msgid "Everything you use now stays free. Pro is an add-on: your settings stay exactly as they are."
+msgstr ""
+
+#: includes/class-axcfs-go-pro.php:73
+msgid "See Pro and pricing"
+msgstr ""
+
+#: includes/class-axcfs-go-pro.php:75
+msgid "One-time payment, lifetime updates"
+msgstr ""
+
+#: includes/class-axcfs-go-pro.php:76
+msgid "Priority support with your license"
+msgstr ""
+
+#: includes/class-axcfs-go-pro.php:77
+msgid "30-day money-back guarantee"
+msgstr ""
+
+#: includes/class-axcfs-go-pro.php:87
+msgid "How upgrading works"
+msgstr ""
+
+#: includes/class-axcfs-go-pro.php:89
+msgid "Buy Pro on our website. You can download it right away, and your license key is emailed to you."
+msgstr ""
+
+#: includes/class-axcfs-go-pro.php:90
+msgid "Go to Plugins → Add New → Upload Plugin, choose the Pro file and click Activate. Keep this free plugin installed."
+msgstr ""
+
+#: includes/class-axcfs-go-pro.php:91
+msgid "Enter your license key when Pro asks for it, so it updates itself like any other plugin."
+msgstr ""
+
+#: includes/class-axcfs-go-pro.php:111
+msgid "Pro"
+msgstr ""
+
+#: includes/class-axcfs-go-pro.php:114
+msgid "Learn more"
+msgstr ""
+
+#: includes/class-axcfs-go-pro.php:116
+msgid "Don't show this again"
+msgstr ""
+
+#: includes/class-axcfs-platforms.php:57
+#: includes/class-axcfs-platforms.php:59
+#: includes/class-axcfs-platforms.php:60
+msgid "Join"
+msgstr ""
+
+#: includes/class-axcfs-platforms.php:65
+#: includes/class-axcfs-platforms.php:66
+msgid "Subscribe"
+msgstr ""
+
+#: includes/class-axcfs-platforms.php:66
+msgid "Newsletter"
+msgstr ""
+
+#: includes/class-axcfs-platforms.php:87
+msgid "Post on X"
+msgstr ""
+
+#: includes/class-axcfs-platforms.php:88
+msgid "Post on Bluesky"
+msgstr ""
+
+#: includes/class-axcfs-platforms.php:89
+msgid "Share on Facebook"
+msgstr ""
+
+#: includes/class-axcfs-platforms.php:90
+msgid "Post on Threads"
+msgstr ""
+
+#: includes/class-axcfs-platforms.php:91
+msgid "Share on LinkedIn"
+msgstr ""
+
+#: includes/class-axcfs-platforms.php:92
+msgid "Post to Reddit"
+msgstr ""
+
+#: includes/class-axcfs-platforms.php:93
+msgid "Pin on Pinterest"
+msgstr ""
+
+#: includes/class-axcfs-platforms.php:94
+msgid "Send on Telegram"
+msgstr ""
+
+#: includes/class-axcfs-platforms.php:95
+msgid "Send on WhatsApp"
+msgstr ""
+
+#: includes/class-axcfs-platforms.php:96
+msgid "Email"
+msgstr ""
+
+#: includes/class-axcfs-platforms.php:97
+msgid "Copy link"
+msgstr ""
+
+#: includes/class-axcfs-platforms.php:98
+msgid "More"
+msgstr ""
+
+#: includes/class-axcfs-platforms.php:98
+msgid "More options"
+msgstr ""
+
+#. translators: 1: table title, 2: article title, 3: site name
+#: includes/class-axcfs-seo.php:49
+#, php-format
+msgid "%1$s, from the article \"%2$s\" on %3$s."
+msgstr ""
+
+#. translators: 1: site name, 2: platform name
+#. translators: 1: @handle, 2: platform name
+#: includes/class-axcfs-settings.php:131
+#: includes/class-axcfs-settings.php:138
+#: includes/class-axcfs-settings.php:141
+#, php-format
+msgid "%1$s on %2$s"
+msgstr ""
+
+#. translators: 1: article title, 2: site name
+#: includes/class-axcfs-share-links.php:171
+#, php-format
+msgid "From \"%1$s\" on %2$s."
+msgstr ""
+
+#: includes/class-axcfs-style.php:331
+msgid "Sorry, you are not allowed to do that."
+msgstr ""
+
+#: includes/class-axcfs-support.php:81
+msgid "Yes (sent with your message)"
+msgstr ""
+
+#: includes/class-axcfs-support.php:81
+msgid "No"
+msgstr ""
+
+#. translators: %s: plugin name
+#: includes/class-axcfs-support.php:125
+#, php-format
+msgid "Get help with %s"
+msgstr ""
+
+#: includes/class-axcfs-support.php:132
+msgid "Send us a message"
+msgstr ""
+
+#: includes/class-axcfs-support.php:133
+msgid "Your message becomes a support ticket, and our answer comes to your email. All fields are required."
+msgstr ""
+
+#: includes/class-axcfs-support.php:134
+msgid "Your name"
+msgstr ""
+
+#: includes/class-axcfs-support.php:134
+msgid "e.g. Jordan Smith"
+msgstr ""
+
+#: includes/class-axcfs-support.php:135
+msgid "Email for our reply"
+msgstr ""
+
+#: includes/class-axcfs-support.php:135
+msgid "If you bought Pro, use the email from your order: your licenses decide your support level."
+msgstr ""
+
+#: includes/class-axcfs-support.php:135
+msgid "e.g. jordan@example.com"
+msgstr ""
+
+#: includes/class-axcfs-support.php:136
+msgid "Subject"
+msgstr ""
+
+#: includes/class-axcfs-support.php:136
+msgid "A few words that sum it up."
+msgstr ""
+
+#: includes/class-axcfs-support.php:136
+msgid "e.g. Settings won't save"
+msgstr ""
+
+#: includes/class-axcfs-support.php:137
+msgid "What's happening?"
+msgstr ""
+
+#: includes/class-axcfs-support.php:137
+msgid "What did you do, what did you expect, and what happened instead? Copy any error message exactly."
+msgstr ""
+
+#: includes/class-axcfs-support.php:137
+msgid "e.g. When I click Save on the settings page, the page reloads but my changes are gone…"
+msgstr ""
+
+#: includes/class-axcfs-support.php:140
+msgid "Include these site details (they help us fix things faster)"
+msgstr ""
+
+#: includes/class-axcfs-support.php:144
+msgid "Site"
+msgstr ""
+
+#: includes/class-axcfs-support.php:145
+msgid "WordPress"
+msgstr ""
+
+#: includes/class-axcfs-support.php:146
+msgid "PHP"
+msgstr ""
+
+#: includes/class-axcfs-support.php:148
+msgid "Pro license"
+msgstr ""
+
+#: includes/class-axcfs-support.php:150
+msgid "Plugin"
+msgstr ""
+
+#: includes/class-axcfs-support.php:156
+msgid "Also include the names of my active plugins"
+msgstr ""
+
+#. translators: %s: website address
+#: includes/class-axcfs-support.php:158
+#, php-format
+msgid "Clicking Send shares your name, email, message and the ticked details with our support desk at %s, only to answer you."
+msgstr ""
+
+#. translators: %s: website address
+#: includes/class-axcfs-support.php:159
+msgid "Send"
+msgstr ""
+
+#: includes/class-axcfs-support.php:163
+msgid "Support levels"
+msgstr ""
+
+#: includes/class-axcfs-support.php:165
+msgid "You have Pro."
+msgstr ""
+
+#: includes/class-axcfs-support.php:165
+msgid "Your license key is sent with your message, so your ticket gets your level automatically."
+msgstr ""
+
+#: includes/class-axcfs-support.php:168
+msgid "We aim to reply"
+msgstr ""
+
+#: includes/class-axcfs-support.php:170
+msgid "Each license counts its sites (1, 2 or 3), and an unlimited license counts 5. All your licenses are added together."
+msgstr ""
+
+#: includes/class-axcfs-support.php:173
+msgid "Prefer a forum?"
+msgstr ""
+
+#: includes/class-axcfs-support.php:173
+msgid "Ask on WordPress.org"
+msgstr ""
+
+#: includes/class-axcfs-support.php:184
+msgid "Sorry, you can't do that."
+msgstr ""
+
+#. translators: %s: website address
+#: includes/class-axcfs-support.php:209
+#, php-format
+msgid "Your message couldn't be sent from this site. Please use the contact form at %s instead."
+msgstr ""
+
+#. translators: 1: article title, 2: table/chart number
+#: includes/class-axcfs-tables.php:162
+#, php-format
+msgid "%1$s – Table %2$d"
+msgstr ""
+
+#. translators: 1: article title, 2: table/chart number
+#: includes/class-axcfs-tables.php:162
+#, php-format
+msgid "%1$s – Chart %2$d"
+msgstr ""
+
+#: includes/class-axcfs-themes.php:17
+msgid "Navy"
+msgstr ""
+
+#: includes/class-axcfs-themes.php:18
+msgid "Brand colors"
+msgstr ""
+
+#: includes/class-axcfs-themes.php:19
+msgid "Light"
+msgstr ""
+
+#: includes/class-axcfs-themes.php:20
+msgid "Dark"
+msgstr ""
+
+#: includes/class-axcfs-themes.php:21
+msgid "Graphite"
+msgstr ""
+
+#: includes/class-axcfs-themes.php:22
+msgid "Match my theme"
+msgstr ""
+
+#: includes/class-axcfs-themes.php:23
+msgid "Custom colors"
+msgstr ""
+
+#: assets/js/block.js:15
+#: assets/js/block.js:42
+msgid "Share Buttons (AxiomSMT)"
+msgstr ""
+
+#: assets/js/block.js:16
+msgid "Share buttons for this page, using your AxiomSMT Connect settings."
+msgstr ""
+
+#: assets/js/block.js:26
+msgid "Label before the buttons"
+msgstr ""
+
+#: assets/js/block.js:27
+msgid "Leave empty for no label."
+msgstr ""

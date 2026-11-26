@@ -1,0 +1,35 @@
+/* AxiomSMT Connect settings screen */
+.axcfs-wrap { max-width: 1180px; }
+.axcfs-tabs { margin-bottom: 0; }
+.axcfs-form { background: #fff; border: 1px solid #c3c4c7; border-top: 0; padding: 8px 24px 4px; }
+.axcfs-panel { display: none; }
+.axcfs-panel.is-active { display: block; }
+.axcfs-lead { font-size: 14px; max-width: 760px; }
+.axcfs-radio { display: inline-flex; align-items: center; gap: 6px; margin: 0 18px 6px 0; }
+.axcfs-submit.is-hidden { display: none; }
+
+/* Profiles */
+.axcfs-profiles { max-width: 980px; margin-top: 8px; }
+.axcfs-profiles td, .axcfs-profiles th { vertical-align: middle; }
+.axcfs-profiles input.regular-text { width: 100%; max-width: 360px; }
+.axcfs-drag-col { width: 28px; }
+.axcfs-handle { cursor: move; color: #8c8f94; }
+.axcfs-plat { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; }
+#axcfs-profile-rows tr.ui-sortable-helper { display: table; background: #fff; box-shadow: 0 6px 18px rgba(0, 0, 0, .15); }
+
+/* Share targets */
+.axcfs-targets { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 8px; max-width: 900px; margin: 12px 0; }
+.axcfs-target { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border: 1px solid #dcdcde; border-radius: 8px; background: #fff; cursor: pointer; }
+.axcfs-target:hover { border-color: #8c8f94; }
+.axcfs-target input { margin: 0; }
+
+.axcfs-tabs .axcfs-design-tab { background: #03002e; color: #fff; border-color: #03002e; }
+.axcfs-tabs .axcfs-design-tab:hover, .axcfs-tabs .axcfs-design-tab:focus { background: #15136a; color: #fff; }
+.axcfs-tabs .axcfs-design-tab .dashicons { font-size: 16px; width: 16px; height: 16px; vertical-align: -2px; color: #1fb6ff; }
+
+/* Go Pro */
+.axcfs-pro { max-width: 760px; padding-bottom: 16px; }
+.axcfs-pro__list { list-style: none; margin: 16px 0 24px; padding: 0; columns: 2; column-gap: 24px; }
+.axcfs-pro__list li { display: flex; gap: 6px; margin-bottom: 8px; break-inside: avoid; }
+.axcfs-pro__list .dashicons { color: #03002e; }
+@media (max-width: 782px) { .axcfs-pro__list { columns: 1; } }
